@@ -58,7 +58,7 @@ The global Small Business Management Software market is estimated at **$45-55 bi
 
 ## Open-Source GitHub Projects
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![n8n stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | **[n8n](https://github.com/n8n-io/n8n)** | Fair-code/open-source workflow automation platform with 400+ integrations used to connect CRM leads, booking forms, invoices, Slack alerts, and email sequences. |
 | [![Plane stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) | **[Plane](https://github.com/makeplane/plane)** | Modern open-source project and task management workspace allowing small business teams to track client deliverables, sprints, roadmaps, and internal docs. |
